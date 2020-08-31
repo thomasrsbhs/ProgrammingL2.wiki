@@ -2,9 +2,12 @@ Game Planning:
 
 - How do you win? 
 
+Reach the end of the canvas, or hit a score limit or max timer.
  
 
 - How do you lose? 
+
+touching an enemy, running out of time.
 
  
 
