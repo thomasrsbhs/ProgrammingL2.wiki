@@ -19,11 +19,6 @@ What sprites are involved?
 - missile sprite
 - scientist/civilian sprite 
 
-
-player sprite 
-enemy sprites
-obstacle sprites 
-
 How does each sprite behave? 
 
 What variables/ constants will you need?
