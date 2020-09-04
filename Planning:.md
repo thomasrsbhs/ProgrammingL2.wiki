@@ -1,4 +1,4 @@
-Game Planning: 
+Game Planning: Jet-pack Joyride inspired game
 
 How do you win?
 
@@ -17,7 +17,7 @@ What sprites are involved?
 
 - player sprite
 - missile sprite
-- scientist/civilian sprite 
+- scientist/civilian sprite (these will count up score when killed)
 
 How does each sprite behave? 
 
