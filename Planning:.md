@@ -1,35 +1,29 @@
-Game Planning:
+**Game Planning:**
 
-- How do you win? 
+**How do you win? **
 
   Reach the end of the canvas, or hit a score limit or max timer. (possibly no winning just survival)
  
-
-- How do you lose? 
+**How do you lose? **
 
   touching an enemy/obstacle or being hit with enemy projectile (missile)
 
- 
-
-- How do you play the game/ controls? 
+**How do you play the game/ controls? **
   
 Up and down arrow for vertical movement (arrow clicks)
-space bar to fire weapon 
+space bar to fire weapon (space-bar click)
 
-- What sprites are involved? 
+**What sprites are involved? **
 
 player sprite 
 enemy sprites
 obstacle sprites 
 
-- How does each sprite behave?  
+**How does each sprite behave?  **
 
-
- 
-
-- What variables/ constants will you need?  
+**What variables/ constants will you need?  **
 
   playerXpos, playerYpos, playerSize (const), playerXspeed, playerYspeed
   gameRun = true // this is for running game and game over 
  
-- Update the sprite behavior to be pseudo code with conditions and vars  
+**Update the sprite behavior to be pseudo code with conditions and vars  **
