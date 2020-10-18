@@ -16,17 +16,26 @@ space bar to fire weapon (space-bar click)
 What sprites are involved? 
 
 - player sprite
-- missile sprite
+- missile sprite || enemies that will kill player
 - scientist/civilian sprite (these will count up score when killed)
 
 How does each sprite behave? 
 
 What variables/ constants will you need?
   player vars: 
-  playerXpos, playerYpos, playerSize (const), playerXspeed, playerYspeed 
+ const PLAYER_XSIZE
+ const PLAYER_YSIZE 
+ const PCAR_SIZE 
+ playerXpos, playerYpos, playerSize (const), playerXspeed, playerYspeed 
 
   enemy vars:
-  enemyXpos, enemyYpos, enemyXspeed, enemyYspeed, enemySize (const)
-  gameRun = true // this is for running game and game over 
+ const ENEMY_SIZE 
+ const ENEMY_WIDTH 
+ const ENEMY_HEIGHT
+ enemyXpos, enemyYpos, enemyXspeed, enemyYspeed, enemySize (const)
+ gameRun = true // this is for running game and game over 
+
+ setup   = random enemyYpos and enemyXspeed for enemies 
+ setUp2  = random enemyYpos spawn on canvas.width for enemies
  
 Update the sprite behavior to be pseudo code with conditions and vars  
