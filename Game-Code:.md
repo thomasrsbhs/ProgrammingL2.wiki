@@ -12,9 +12,8 @@ gameRun = true // this is for running game and game over
 
 Arrays: 
 
-
-
-Enemies (old muliple objects for enemy info) 
+Enemies (old muliple objects for enemy info)
+coins 
 
  
 
