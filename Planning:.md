@@ -7,6 +7,8 @@ How do you win?
 
 
 How do you lose? 
+***
+
 
 - touching an enemy/obstacle or being hit with enemy projectile (missile)
 - falling too far past the canvas 
