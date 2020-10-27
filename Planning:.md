@@ -18,8 +18,10 @@ How do you lose?
 
 How do you play the game/ controls? 
   
-Up and down arrow for vertical movement (arrow clicks)
-space bar to fire weapon (space-bar click)
+- arrow keys or WASD for player move || gravity allows for down move
+  
+- avoid missiles and lasers (survive as long as possible)
+
 
 What sprites are involved? 
 
@@ -28,6 +30,9 @@ What sprites are involved?
 - scientist/civilian sprite (these will count up score when killed)
 
 How does each sprite behave? 
+
+-  player sprite behaves with player input and will cycle between sprite animations 
+-  enemy missiles will spawn at a random y-pos and move at a random speed possiblt killing the player 
 
 What variables/ constants will you need?
   player vars: 
