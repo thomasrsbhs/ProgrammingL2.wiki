@@ -1,12 +1,17 @@
-Game Planning: Jet-pack Joyride inspired game
+Game Planning: Jet-pack Joyride / flappy bird inspired game
 
 How do you win?
 
-  Reach the end of the canvas, or hit a score limit or max timer. (possibly no winning just survival)
+  Survive as long as possible, player score and meters travelled will increase as you go.
  
+
+
 How do you lose? 
 
-  touching an enemy/obstacle or being hit with enemy projectile (missile)
+- touching an enemy/obstacle or being hit with enemy projectile (missile)
+- falling too far past the canvas 
+
+
 
 How do you play the game/ controls? 
   
