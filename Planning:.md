@@ -5,7 +5,7 @@ Game Planning: Jet-pack Joyride / flappy bird inspired game
 
 How do you win?
 
-  Survive as long as possible, player score and meters travelled will increase as you go.
+  Survive as long as possible, and get the highest score you can. 
  
 
 
@@ -18,7 +18,7 @@ How do you lose?
 
 How do you play the game/ controls? 
   
-- arrow keys or WASD for player move || gravity allows for down move
+- arrow keys (for left & right), spacebar for up
   
 - avoid missiles and lasers (survive as long as possible)
 
@@ -27,28 +27,56 @@ What sprites are involved?
 
 - player sprite
 - missile sprite || enemies that will kill player
-- scientist/civilian sprite (these will count up score when killed)
+- powerup/shield sprite
 
 How does each sprite behave? 
 
--  player sprite behaves with player input and will cycle between sprite animations 
--  enemy missiles will spawn at a random y-pos and move at a random speed possiblt killing the player 
+-  player sprite behaves with player input and will cycle between sprite animations (left, right and upward movement, will fall when inactive)
+-  enemy missiles will spawn at a random position and move at a random speed for the player to evade. (enemies will only move horizontally)
 
 What variables/ constants will you need?
   player vars: 
- const PLAYER_XSIZE
- const PLAYER_YSIZE 
- const PCAR_SIZE 
- playerXpos, playerYpos, playerSize (const), playerXspeed, playerYspeed 
+ const PLAYER_SIZE
+ playerXpos, playerYpos, playerSize (const), playerXspeed, playerYspeed // for movement speeds, and player collisions 
 
   enemy vars:
  const ENEMY_SIZE 
- const ENEMY_WIDTH 
- const ENEMY_HEIGHT
- enemyXpos, enemyYpos, enemyXspeed, enemyYspeed, enemySize (const)
- gameRun = true // this is for running game and game over 
+ enemyXpos, enemyYpos, enemyXspeed, enemyYspeed, ENEMY_SIZE (const) // for 
+  
 
- setup   = random enemyYpos and enemyXspeed for enemies 
- setUp2  = random enemyYpos spawn on canvas.width for enemies
+//key presses:
+
+        var spaceKeyPress = false;
+        var leftKeyPress = false;
+        var rightKeyPress = false;
+        var upKeyPress = false;
+        var downKeyPress = false;
+
+//key codes
+        const SPACE_KEY = 32;
+        const LEFT_KEY = 37;
+        const RIGHT_KEY = 39;
+       
+ //game 
+        var score = 0;
+        var lives = 3;
+        var deaths = 0;
+        var gameRun = true; // this is for running game and game over cases
+        var settingUp = true; // for setting up player positions and enemy positions when gameRun = true
+
+
+//difficulty vars: // basic difficulty info, that will adjust when player selects difficulty
+        var totalEnemies = 4;
+        var maxSpeed = 0;
+        var minSpeed = 0;
+
+var difficulty = ''; // vars for difficulty prompt
+        var difficultyPass = false; //when difficulty prompt is entered false
+
+var userName = ''; //username text prompt, player enters their name here
+        var userPass = false;
+
+ setup   = random enemyYpos and enemyXspeed for enemies array  
+ setUp2  = random enemyXpos spawn on canvas.width for enemies
  
-Update the sprite behavior to be pseudo code with conditions and vars  
+
