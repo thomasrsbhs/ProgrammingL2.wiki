@@ -48,6 +48,14 @@ What variables/ constants will you need?
         var enemyYpos = 200 - ENEMY_SIZE;
         var enemyXspeed = 5;
         var enemyYspeed = 5;
+powerup vars: for powerup movements, collisions with player & affects
+        const POWER_SIZE = 25;
+        var powerXpos = 400 - POWER_SIZE;
+        var powerYpos = 200 - POWER_SIZE;
+        var powerXspeed = 5;
+        var powerYspeed = 5;
+        var totalPowers = 1;
+
 
 key presses: for when keys are not pressed
 
