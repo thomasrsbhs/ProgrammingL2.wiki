@@ -14,7 +14,7 @@ var enemy = {
 }
 
 function enemyMove(){
-enemies.forEach(function(enemy) {
+enemies.forEach(function(enemy) { // spawns and move multiple enemy squares 
 
                 var totalEnemies = '';
 
@@ -60,13 +60,21 @@ if (gameRun)
 
  
 
-playerMove 
+playerMove(); 
 
 // if keypressed == true (eg left_key) 
 
 Then change playerXpos by playerXspeed 
 
 // same applies for vertrical movement by playerYpos and player Yspeed changes needed 
+
+powerMove():
+
+//moves powerup along the left side of the canvas towards the player at a constant speed
+//using math.random the powerup will spawn at a random powerXpos along the canvas.width so that th eplayer can not abuse its benefit
+//when colliding with the player, increases lives by 1, and decreases deaths by 1. (A way for the player to extend their play time)
+
+*once lives hit a threshold powerups will stop spawning and player will not be able to get extra lives anymore
 
  
 
